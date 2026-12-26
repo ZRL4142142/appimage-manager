@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=AppImage 管家
+Name[en]=AppImage Manager
+Comment=管理、启动并集成你的 AppImage 应用
+Comment[en]=Manage, launch and integrate AppImage applications
+Exec=AppRun %U
+Icon=appimage-manager
+Terminal=false
+Categories=Utility;System;FileTools;
+Keywords=AppImage;manager;updater;
+StartupNotify=true
+StartupWMClass=com.appimage.manager.appimage_manager
+X-AppImage-Version=1.0.0

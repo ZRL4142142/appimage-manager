@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+
+HERE="$(dirname "$(readlink -f "$0")")"
+if [ -z "${APPDIR:-}" ]; then
+  APPDIR="$HERE"
+fi
+export APPDIR
+
+# 管理器自身及子进程都只以当前用户身份运行，不提权。
+exec "$APPDIR/usr/bin/appimage_manager" "$@"

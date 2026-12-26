@@ -1,0 +1,28 @@
+name: appimage_manager
+description: "AppImage 管家 — 基于 Material 3 的 Linux AppImage 管理器"
+publish_to: 'none'
+homepage: https://github.com/ZRL4142142/appimage-manager
+repository: https://github.com/ZRL4142142/appimage-manager
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  crypto: ^3.0.6
+  file_selector: ^1.1.0
+  flutter_svg: ^2.4.0
+  material_ui: ^1.13.0
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.svg
